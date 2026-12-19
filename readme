@@ -1,0 +1,15 @@
+README – PROJETO DESCUBRA RN
+
+O Descubra RN foi um projeto feito na disciplina de Autoria Web com o objetivo de apresentar um pouco do Rio Grande do Norte, seus pontos turísticos e algumas curiosidades sobre o estado
+
+O site possui quatro páginas a inicial apresenta o projeto, a página Sobre fala sobre o turismo no RN, a Galeria mostra alguns pontos turísticos de Natal e Caicó e a página Curiosidades traz algumas informações interessantes sobre o estado
+
+Para criar o site usamos HTML, CSS e JavaScript, o HTML foi usado para montar as páginas, o CSS para organizar a aparência e o JavaScript para adicionar algumas interações
+
+Cada integrante ficou responsável por uma parte, Júlio César fez duas páginas HTML, Maria Clara fez as outras duas, Ticiene ficou com o CSS e Julianna com o JavaScript, o projeto foi feito do zero, sem reaproveitar partes de trabalhos anteriores
+
+No JavaScript criamos um painel com um seletor de cores e dois botões, o Destacar muda a cor e o tamanho do texto, enquanto o Restaurar faz tudo voltar ao normal
+
+Também fizemos pesquisas sobre o Rio Grande do Norte para completar os textos e encontrar imagens para o site, usando a inteligência artificial apenas como apoio nessas pesquisas
+
+Com o projeto conseguimos praticar o que aprendemos nas aulas e conhecer um pouco mais sobre o nosso estado.

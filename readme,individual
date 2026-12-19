@@ -1,0 +1,72 @@
+relatorios individual
+
+Relatório sobre o CSS
+
+No projeto Descubra RN, utilizei CSS para deixar o site mais bonito e organizado.
+
+Usei cores de fundo, fontes, tamanhos de textos, margens e espaçamentos para organizar as páginas.
+
+Também utilizei:
+
+- Header: para estilizar o cabeçalho.
+- Nav: para organizar o menu.
+- Main: para organizar o conteúdo principal.
+- Section: para separar os conteúdos em blocos.
+- Img: para ajustar as imagens.
+- Footer: para estilizar o rodapé.
+- Hover: para mudar a cor dos links quando o mouse passa por cima.
+- Media Query: para adaptar o site às telas de celulares.
+
+Também usei bordas arredondadas e alinhamento de textos.
+
+Com isso, consegui deixar todas as páginas com uma aparência organizada e parecida entre si.
+
+RELATÓRIO – DESENVOLVIMENTO DAS PÁGINAS DO SITE SOBRE O TURISMO DO RIO GRANDE DO NORTE
+
+
+Durante o desenvolvimento do projeto de HTML, que tinha como tema o turismo do Rio Grande do Norte, fiquei responsável pela elaboração das páginas Curiosidades e Sobre. O objetivo do site era apresentar informações sobre o estado, destacando suas características, atrações e aspectos que tornam o Rio Grande do Norte um destino turístico interessante.
+
+
+Na página Sobre, apresentei informações relacionadas ao turismo do Rio Grande do Norte, destacando a importância do turismo para o estado e suas características. A página foi desenvolvida com o objetivo de apresentar o tema do site e mostrar um pouco da riqueza turística e cultural potiguar.
+
+
+Na página Curiosidades, trabalhei com informações interessantes sobre o Rio Grande do Norte, destacando aspectos que chamam a atenção dos visitantes e valorizam o estado como destino turístico. A intenção foi apresentar fatos e informações que ajudassem as pessoas a conhecer melhor o estado e suas atrações.
+
+
+A participação nesse projeto foi importante para colocar em prática os conhecimentos adquiridos durante as aulas e conhecer melhor o turismo do Rio Grande do Norte. Ao desenvolver as páginas Curiosidades e Sobre, pude contribuir para apresentar as riquezas turísticas do nosso estado e mostrar um pouco do que ele tem a oferecer aos visitantes.
+
+Relatório do projeto de autoria web
+
+Na página index coloquei o nome do site, uma imagem e alguns textos falando sobre o Rio Grande do Norte e o objetivo do projeto, também fiz uma parte explicando o que as pessoas poderiam encontrar no site, como as páginas Sobre, Galeria e Curiosidades, e coloquei os links para acessar cada uma delas
+
+Na página da galeria coloquei alguns pontos turísticos de Natal e Caicó, cada um com uma imagem e uma pequena descrição, de Natal escolhi as praias de Ponta Negra, Areia Preta, Praia dos Artistas e Praia do Meio, já de Caicó coloquei a Ilha de Sant'Ana, a Catedral de Sant'Ana e o Castelo de Engady
+
+Para fazer a página usei HTML e também pesquisei sobre os pontos turísticos para por no site.
+
+RELATÓRIO – JAVASCRIPT E INTERAÇÃO
+
+Introdução
+
+Nessa parte do projeto usamos JavaScript para deixar o site mais interativo, permitindo que o visitante mude a aparência de um painel
+
+Desenvolvimento
+
+Criamos um seletor de cores para mudar o fundo do painel e também dois botões, um de destacar, que muda a cor do texto para vermelho e aumenta o tamanho da letra, e outro de restaurar, que faz o painel voltar à aparência inicial
+
+Funcionamento do JavaScript
+
+Para fazer isso usamos algumas funções do JavaScript, como o querySelector, para selecionar os elementos, e o addEventListener, para fazer os botões e o seletor funcionarem
+
+Também usamos propriedades para mudar o fundo, a cor do texto e o tamanho da letra
+
+Participação do CSS
+
+O CSS foi usado para deixar o painel organizado e definir sua aparência inicial, como as cores, bordas e espaçamentos
+
+Testes
+
+Verificamos se o seletor muda as cores, se o botão de destaque funciona e se o botão de restaurar faz o painel voltar à aparência inicial
+
+Conclusão
+
+Com essa parte do projeto aprendemos um pouco mais sobre JavaScript e como ele pode ser usado para deixar um site mais interativo e interessante.
